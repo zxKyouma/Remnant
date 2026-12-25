@@ -1,0 +1,15 @@
+id,quantity,group,value,interval,file,entry
+A01a,signal during the light,second,0.00,-0.05 to 0.04,returned_state_second,signal during the light
+A01b,signal during the light,first,-0.02,-0.05 to 0.01,returned_state_first,signal during the light
+A02a,returned signal,second,0.38,0.30 to 0.50,returned_state_second,returned signal
+A02b,returned signal,first,0.38,0.29 to 0.48,returned_state_first,returned signal
+C01a,shared fraction,second,0.80,0.64 to 1.00,returned_state_second,shared fraction
+C01b,shared fraction,first,0.95,0.72 to 1.08,returned_state_first,shared fraction
+D01a,strength,second,0.51,0.43 to 0.64,returned_state_second,strength
+D01b,strength,first,0.53,0.40 to 0.65,returned_state_first,strength
+H01a,pattern similarity,second,0.65,0.53 to 0.78,returned_state_second,pattern similarity
+H01b,pattern similarity,first,0.65,0.56 to 0.73,returned_state_first,pattern similarity
+H02a,pattern similarity before the light,second,0.82,0.69 to 0.92,returned_state_second,pattern similarity before the light
+H02b,pattern similarity before the light,first,0.95,0.88 to 1.01,returned_state_first,pattern similarity before the light
+N02a,recordings and mice,second,"57, 18",,returned_state_second,"recordings, mice"
+N02b,recordings and mice,first,"52, 18",,returned_state_first,"recordings, mice"

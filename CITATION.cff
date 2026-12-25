@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+title: Remnant
+type: software
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/zxKyouma/Remnant
+authors:
+  - family-names: Low
+    given-names: Zhen Xuen Brandon
+    affiliation: Monash University Malaysia
+preferred-citation:
+  type: unpublished
+  title: Short-term memory survives bilateral frontal silencing in a weakened form
+  authors:
+    - family-names: Low
+      given-names: Zhen Xuen Brandon
+  year: 2026

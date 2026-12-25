@@ -1,0 +1,30 @@
+id,quantity,group,value,interval,file,entry
+A03,"returned signal, instructed sides shuffled",second,p = 0.001,1000 draws,shuffle_tests_second,"returned signal/p, shuffles"
+C02,"covariance between hemispheres, trials of the right one shuffled",second,p = 0.001,1000 draws,shuffle_tests_second,"covariance between hemispheres/p, shuffles"
+D14a,"strength, compared with a control memory of the same age",second,0.53,0.45 to 0.66,same_age_control_second,strength
+D14b,"strength, compared with a control memory of the same age",first,0.53,0.39 to 0.64,same_age_control_first,strength
+D15a,strength of a control memory of the same age,second,0.63,0.49 to 0.71,same_age_control_second,strength of a control memory of the same age
+D15b,strength of a control memory of the same age,first,0.66,0.59 to 0.74,same_age_control_first,strength of a control memory of the same age
+D16a,difference in strength from a control memory of the same age,second,-0.11,-0.20 to 0.03,same_age_control_second,difference
+D16b,difference in strength from a control memory of the same age,first,-0.13,-0.27 to -0.05,same_age_control_first,difference
+D20b,size of the returned difference over all neurons,first,0.61,0.46 to 0.73,same_age_control_first,size of the difference over all neurons
+E01a,correlation of predicted and actual performance,second,0.78,0.25 to 0.89,performance_link_second,correlation
+E01b,correlation of predicted and actual performance,first,0.68,0.38 to 0.91,performance_link_first,correlation
+E02,"correlation of performance, mice shuffled",second,p = 0.002,1000 draws,shuffle_tests_second,"correlation of performance/p, shuffles"
+E03a,correlation beyond control performance,second,0.80,0.23 to 0.89,performance_link_second,correlation beyond control performance
+E03b,correlation beyond control performance,first,0.48,0.05 to 0.86,performance_link_first,correlation beyond control performance
+E04,"correlation beyond control performance, mice shuffled",second,p = 0.001,1000 draws,shuffle_tests_second,"correlation of performance beyond control/p, shuffles"
+E07a,"percent correct, silenced",second,68.2,61.4 to 74.1,performance_link_second,"percent correct, silenced"
+E07b,"percent correct, silenced",first,70.9,64.6 to 77.1,performance_link_first,"percent correct, silenced"
+E08a,"percent correct, predicted",second,69.0,64.2 to 74.9,performance_link_second,"percent correct, predicted"
+E08b,"percent correct, predicted",first,70.0,64.1 to 77.8,performance_link_first,"percent correct, predicted"
+E09a,actual minus predicted,second,-0.9,-4.7 to 1.7,performance_link_second,actual minus predicted
+E09b,actual minus predicted,first,0.9,-1.6 to 3.7,performance_link_first,actual minus predicted
+E10a,"percent correct, control",second,85.2,78.5 to 87.7,performance_link_second,"percent correct, control"
+E10b,"percent correct, control",first,88.4,81.9 to 91.6,performance_link_first,"percent correct, control"
+E11,"second version, signal 0.2 to 0.5 s after the light",second,0.39,-0.33 to 0.82,second_implementation_second,"correlation, signal 0.2 to 0.5 s after the light"
+E12,"second version, separate trials for signal and choices",second,0.72,,second_implementation_second,"correlation, separate trials for signal and choices"
+E16,"second version, size of the signal alone",second,0.83,,second_implementation_second,"correlation, size of the signal alone"
+E17,"second version, correlation of predicted and actual performance",second,0.84,0.37 to 0.90,second_implementation_second,correlation
+G23a,"observed minus expected effect of the previous lick, from the signal",second,-0.03,-0.12 to 0.04,unchanged_pull_second,observed minus expected
+G23b,"observed minus expected effect of the previous lick, from the signal",first,-0.03,-0.08 to 0.02,unchanged_pull_first,observed minus expected

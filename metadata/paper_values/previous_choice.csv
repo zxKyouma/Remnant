@@ -1,0 +1,93 @@
+id,quantity,group,value,interval,file,entry
+N01a,recordings and mice,second,"73, 20",,performance_second,recordings and mice
+N01b,recordings and mice,first,"60, 19",,performance_first,recordings and mice
+N05a,"trials, control",second,16940,,performance_second,"trials, control"
+N05b,"trials, control",first,15433,,performance_first,"trials, control"
+N06a,"trials, both silenced",second,3629,,performance_second,"trials, both silenced"
+N06b,"trials, both silenced",first,3223,,performance_first,"trials, both silenced"
+B01a,"percent correct, control",second,79.9,76.8 to 82.9,performance_second,"percent correct, control"
+B01b,"percent correct, control",first,84.3,80.8 to 87.4,performance_first,"percent correct, control"
+B02a,"percent correct, left silenced",second,73.9,70.1 to 77.2,performance_second,"percent correct, left silenced"
+B02b,"percent correct, left silenced",first,77.8,73.6 to 81.6,performance_first,"percent correct, left silenced"
+B03a,"percent correct, right silenced",second,74.6,71.5 to 77.5,performance_second,"percent correct, right silenced"
+B03b,"percent correct, right silenced",first,79.3,74.8 to 83.2,performance_first,"percent correct, right silenced"
+B04a,"percent correct, both silenced",second,64.0,59.4 to 68.8,performance_second,"percent correct, both silenced"
+B04b,"percent correct, both silenced",first,68.7,63.6 to 73.1,performance_first,"percent correct, both silenced"
+G01a,"weight of the previous lick, control, one and both silenced",second,"7.1, 8.8, 15.4",,previous_choice_second,"weight of previous lick, control, one and both silenced"
+G01b,"weight of the previous lick, control, one and both silenced",first,"3.4, 8.8, 11.4",,previous_choice_first,"weight of previous lick, control, one and both silenced"
+G02a,"increase in the weight, both silenced",second,8.3,3.7 to 12.8,previous_choice_second,"increase, both silenced"
+G02b,"increase in the weight, both silenced",first,8.0,3.8 to 12.8,previous_choice_first,"increase, both silenced"
+G03,"p of the increase, light labels shuffled",second,p = 0.003,300 draws,previous_choice_second,"p, light labels shuffled"
+G04a,increase in the gap in percent correct,second,6.0,1.1 to 10.5,previous_choice_second,increase in the gap
+G04b,increase in the gap in percent correct,first,6.5,1.6 to 11.9,previous_choice_first,increase in the gap
+G05a,"instructed side was that of the previous lick, percent",second,37.2,35.9 to 38.6,previous_choice_second,"instructed side was that of the previous lick, percent"
+G05b,"instructed side was that of the previous lick, percent",first,36.8,35.7 to 37.8,previous_choice_first,"instructed side was that of the previous lick, percent"
+G06a,"spread of side lean, control and silenced",second,0.12 to 0.47,,previous_choice_second,"spread of side lean, control and silenced"
+G06b,"spread of side lean, control and silenced",first,0.10 to 0.35,,previous_choice_first,"spread of side lean, control and silenced"
+G07,"previous lick rewarded, silenced trials, percent",second,77.3,73.9 to 80.3,previous_choice_second,"previous lick rewarded, silenced trials, percent"
+G08,"previous lick rewarded, silenced trials, percent",first,81.7,77.5 to 85.1,previous_choice_first,"previous lick rewarded, silenced trials, percent"
+G09,simulated studies with a side lean,simulated,480,,side_lean_simulation_first,simulated studies
+G10,"percent that met the criterion, highest",simulated,10 percent,,side_lean_simulation_first,"percent that met the criterion, highest"
+G11,largest increase,simulated,6.6,,side_lean_simulation_first,largest increase
+G12,"percent that met the criterion, only a steady lean when silenced",simulated,0 percent,,side_lean_simulation_first,"percent that met the criterion, only a steady lean when silenced"
+G18a,"increase in the weight, one hemisphere silenced",second,1.8,-1.6 to 5.2,previous_choice_second,"increase, one hemisphere silenced"
+G18b,"increase in the weight, one hemisphere silenced",first,5.4,2.3 to 8.6,previous_choice_first,"increase, one hemisphere silenced"
+G19,increase in the weight with slow waves,first,8.2,4.0 to 12.9,slow_changes_first,increase with slow waves
+G20,"log-odds weight of the previous lick, control and silenced",second,"0.25, 0.46",,previous_choice_second,"log-odds weight of previous lick, control and silenced"
+G21,increase in the log-odds weight,second,0.21,0.09 to 0.37,previous_choice_second,increase in the log-odds weight
+G22a,"gap in percent correct, observed minus expected",second,2.9,-2.7 to 7.8,previous_choice_second,"gap, observed minus expected"
+G22b,"gap in percent correct, observed minus expected",first,5.4,0.1 to 11.0,previous_choice_first,"gap, observed minus expected"
+M01b,percent of previous trials with light,first,39,,previous_choice_first,percent of previous trials with light
+M02b,"increase, previous trial control",first,6.4,0.5 to 12.8,previous_choice_first,"increase, previous trial control"
+M03b,"increase, previous trial silenced",first,9.0,2.7 to 15.3,previous_choice_first,"increase, previous trial silenced"
+T01a,share of trials with the side of the trial before,second,0.39,,trial_order_second,share of trials with the side of the trial before
+T01b,share of trials with the side of the trial before,first,0.38,,trial_order_first,share of trials with the side of the trial before
+T02a,"runs longer than two trials, percent",second,5 percent,,trial_order_second,"runs longer than two trials, percent"
+T02b,"runs longer than two trials, percent",first,4 percent,,trial_order_first,"runs longer than two trials, percent"
+T03a,"no clue, returned signal",second,0.41,0.32 to 0.55,trial_order_second,"no clue, returned signal"
+T03b,"no clue, returned signal",first,0.41,0.33 to 0.51,trial_order_first,"no clue, returned signal"
+T04a,"no clue, shared fraction",second,0.76,0.55 to 1.12,trial_order_second,"no clue, shared fraction"
+T04b,"no clue, shared fraction",first,0.97,0.77 to 1.17,trial_order_first,"no clue, shared fraction"
+T05a,"no clue, strength",second,0.51,0.43 to 0.67,trial_order_second,"no clue, strength"
+T05b,"no clue, strength",first,0.55,0.42 to 0.66,trial_order_first,"no clue, strength"
+T06a,"no clue, increase in the weight of the previous lick",second,8.0,2.3 to 13.3,trial_order_second,"no clue, increase in the weight of the previous lick"
+T06b,"no clue, increase in the weight of the previous lick",first,6.4,0.6 to 12.7,trial_order_first,"no clue, increase in the weight of the previous lick"
+T07a,"difference in percent correct, control",second,-2.0,-5.1 to 0.5,trial_order_second,"difference in percent correct, control"
+T07b,"difference in percent correct, control",first,-2.5,-4.4 to -0.7,trial_order_first,"difference in percent correct, control"
+T08a,"difference in percent correct, both silenced",second,-2.7,-7.3 to 1.4,trial_order_second,"difference in percent correct, both silenced"
+T08b,"difference in percent correct, both silenced",first,-3.9,-7.6 to -0.1,trial_order_first,"difference in percent correct, both silenced"
+P01a,"late, shift beyond a weakened control lean",second,0.079,0.030 to 0.128,signal_shift_second,"late, shift beyond a weakened control lean"
+P01b,"late, shift beyond a weakened control lean",first,0.053,0.016 to 0.096,signal_shift_first,"late, shift beyond a weakened control lean"
+P02a,"late, shift",second,0.095,0.041 to 0.146,signal_shift_second,"late, shift"
+P02b,"late, shift",first,0.086,0.037 to 0.136,signal_shift_first,"late, shift"
+P03a,"late, p of the shift, light labels shuffled",second,p = 0.001,1000 draws,signal_shift_second,"late, p of the shift, light labels shuffled"
+P03b,"late, p of the shift, light labels shuffled",first,p = 0.001,1000 draws,signal_shift_first,"late, p of the shift, light labels shuffled"
+P04a,"before, shift beyond a weakened control lean",second,-0.002,-0.044 to 0.039,signal_shift_second,"before, shift beyond a weakened control lean"
+P04b,"before, shift beyond a weakened control lean",first,-0.009,-0.047 to 0.033,signal_shift_first,"before, shift beyond a weakened control lean"
+P05a,"late, previous lick, control",second,-0.027,-0.074 to 0.025,signal_shift_second,"late, previous lick, control"
+P05b,"late, previous lick, control",first,-0.053,-0.102 to -0.010,signal_shift_first,"late, previous lick, control"
+P06a,"late, previous lick, both silenced",second,0.068,0.010 to 0.127,signal_shift_second,"late, previous lick, both silenced"
+P06b,"late, previous lick, both silenced",first,0.034,-0.010 to 0.082,signal_shift_first,"late, previous lick, both silenced"
+P07a,"late, later licks, both silenced",second,0.048,-0.073 to 0.153,signal_shift_second,"late, later licks, both silenced"
+P07b,"late, later licks, both silenced",first,0.061,-0.095 to 0.186,signal_shift_first,"late, later licks, both silenced"
+P08a,recordings and mice,second,"60, 19",,signal_shift_second,recordings and mice
+P08b,recordings and mice,first,"53, 17",,signal_shift_first,recordings and mice
+P09a,"increase in the weight of the previous lick, without the signal",second,8.7,4.1 to 13.6,signal_shift_second,"increase in the weight of the previous lick, without the signal"
+P09b,"increase in the weight of the previous lick, without the signal",first,7.9,3.4 to 13.1,signal_shift_first,"increase in the weight of the previous lick, without the signal"
+P10a,"increase in the weight of the previous lick, with the signal",second,5.9,1.3 to 10.8,signal_shift_second,"increase in the weight of the previous lick, with the signal"
+P10b,"increase in the weight of the previous lick, with the signal",first,4.6,0.7 to 9.2,signal_shift_first,"increase in the weight of the previous lick, with the signal"
+W01,"simulated drift, average increase",simulated,2.1,,slow_changes_first,"simulated, average increase"
+W02,"simulated drift, largest increase",simulated,7.5,,slow_changes_first,"simulated, largest increase"
+W03,"simulated drift, studies",simulated,180,,slow_changes_first,simulated studies
+W04,"simulated drift, lowest weight of later licks",simulated,11.4,,slow_changes_first,"simulated, lowest weight of later licks"
+W05a,weight of later licks,second,5.6,,slow_changes_second,weight of later licks
+W05b,weight of later licks,first,3.9,-6.3 to 12.3,slow_changes_first,weight of later licks
+W06,"model with a drift, studies with a false increase",simulated,8,,drifting_preference_first,studies with a false increase
+Y09,mice with a larger weight of the previous lick,second,18 of 20,,previous_choice_second,mice with a larger weight of the previous lick
+Y11a,"percent correct, previous lick to the other side, control",second,77.3,72.6 to 81.7,previous_choice_second,"percent correct, previous lick to the other side, control"
+Y11b,"percent correct, previous lick to the same side, control",second,84.9,82.1 to 87.7,previous_choice_second,"percent correct, previous lick to the same side, control"
+Y12a,"percent correct, previous lick to the other side, both silenced",second,59.3,53.3 to 65.4,previous_choice_second,"percent correct, previous lick to the other side, both silenced"
+Y12b,"percent correct, previous lick to the same side, both silenced",second,72.9,68.3 to 77.2,previous_choice_second,"percent correct, previous lick to the same side, both silenced"
+Y13a,"weight of the instructed side, control",second,63.4,58.0 to 68.4,previous_choice_second,"weight of instructed side, control"
+Y13b,"weight of the instructed side, both silenced",second,30.8,22.4 to 39.4,previous_choice_second,"weight of instructed side, both silenced"
+Y23,mice with a smaller weight of the instructed side,second,20 of 20,,previous_choice_second,mice with a smaller weight of the instructed side

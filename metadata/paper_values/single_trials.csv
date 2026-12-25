@@ -1,0 +1,98 @@
+id,quantity,group,value,interval,file,entry
+A10a,"ROC area, silenced, during the light",second,0.50,0.48 to 0.53,separation_over_time_second,"silenced, during the light"
+A10b,"ROC area, silenced, during the light",first,0.51,0.49 to 0.54,separation_over_time_first,"silenced, during the light"
+A11a,"ROC area, silenced, 0-0.3 s after",second,0.61,0.58 to 0.64,separation_over_time_second,"silenced, 0-0.3 s after"
+A11b,"ROC area, silenced, 0-0.3 s after",first,0.60,0.56 to 0.64,separation_over_time_first,"silenced, 0-0.3 s after"
+A12a,"ROC area, silenced, 0.3-0.6 s after",second,0.64,0.60 to 0.69,separation_over_time_second,"silenced, 0.3-0.6 s after"
+A12b,"ROC area, silenced, 0.3-0.6 s after",first,0.67,0.62 to 0.71,separation_over_time_first,"silenced, 0.3-0.6 s after"
+A13a,"ROC area, silenced, 0.6-0.9 s after",second,0.69,0.65 to 0.74,separation_over_time_second,"silenced, 0.6-0.9 s after"
+A13b,"ROC area, silenced, 0.6-0.9 s after",first,0.71,0.68 to 0.75,separation_over_time_first,"silenced, 0.6-0.9 s after"
+A15a,"ROC area, control, 0.6-0.9 s after",second,0.94,0.92 to 0.95,separation_over_time_second,"control, 0.6-0.9 s after"
+A15b,"ROC area, control, 0.6-0.9 s after",first,0.95,0.94 to 0.97,separation_over_time_first,"control, 0.6-0.9 s after"
+A16a,"firing left during the light, median, lowest and highest",second,"0.119, 0.004, 0.670",,firing_during_light_second,"firing left, median, lowest and highest"
+A16b,"firing left during the light, median, lowest and highest",first,"0.126, 0.006, 0.848",,firing_during_light_first,"firing left, median, lowest and highest"
+A17a,"ROC area, control, before the light",second,0.72,0.67 to 0.76,separation_over_time_second,"control, before the light"
+A17b,"ROC area, control, before the light",first,0.75,0.70 to 0.79,separation_over_time_first,"control, before the light"
+A18a,"ROC area, control, during the light",second,0.84,0.81 to 0.87,separation_over_time_second,"control, during the light"
+A18b,"ROC area, control, during the light",first,0.86,0.83 to 0.90,separation_over_time_first,"control, during the light"
+A19a,"ROC area, control, 0-0.3 s after",second,0.89,0.87 to 0.92,separation_over_time_second,"control, 0-0.3 s after"
+A19b,"ROC area, control, 0-0.3 s after",first,0.92,0.89 to 0.94,separation_over_time_first,"control, 0-0.3 s after"
+A22a,"ROC area, control, 0.3-0.6 s after",second,0.92,0.90 to 0.94,separation_over_time_second,"control, 0.3-0.6 s after"
+A22b,"ROC area, control, 0.3-0.6 s after",first,0.94,0.92 to 0.96,separation_over_time_first,"control, 0.3-0.6 s after"
+A23a,"ROC area, silenced, before the light",second,0.68,0.64 to 0.72,separation_over_time_second,"silenced, before the light"
+A23b,"ROC area, silenced, before the light",first,0.70,0.66 to 0.75,separation_over_time_first,"silenced, before the light"
+C03a,"shared fraction, control",second,0.92,0.87 to 0.96,shared_fraction_control_second,control
+C03b,"shared fraction, control",first,0.95,0.91 to 0.99,shared_fraction_control_first,control
+C04a,"shared fraction, silenced, same calculation as for control",second,0.82,0.66 to 1.00,shared_fraction_control_second,silenced
+C04b,"shared fraction, silenced, same calculation as for control",first,0.94,0.75 to 1.03,shared_fraction_control_first,silenced
+C05a,"correlation of hemispheres, rank correlation, control",second,0.49,0.39 to 0.59,hemisphere_agreement_second,"rank correlation, control"
+C05b,"correlation of hemispheres, rank correlation, control",first,0.58,0.50 to 0.66,hemisphere_agreement_first,"rank correlation, control"
+C06a,"correlation of hemispheres, rank correlation, silenced",second,0.28,0.18 to 0.38,hemisphere_agreement_second,"rank correlation, silenced"
+C06b,"correlation of hemispheres, rank correlation, silenced",first,0.35,0.22 to 0.46,hemisphere_agreement_first,"rank correlation, silenced"
+C07a,"correlation of hemispheres, rank correlation, change",second,-0.21,-0.29 to -0.14,hemisphere_agreement_second,"rank correlation, change"
+C07b,"correlation of hemispheres, rank correlation, change",first,-0.23,-0.32 to -0.16,hemisphere_agreement_first,"rank correlation, change"
+C08a,"correlation of hemispheres, without noise, change",second,-0.23,-0.48 to 0.01,hemisphere_agreement_second,"without noise, change"
+C08b,"correlation of hemispheres, without noise, change",first,0.03,-0.21 to 0.47,hemisphere_agreement_first,"without noise, change"
+C09a,"correlation of hemispheres, without noise, control",second,1.06,0.89 to 1.23,hemisphere_agreement_second,"without noise, control"
+C09b,"correlation of hemispheres, without noise, control",first,1.20,1.11 to 1.31,hemisphere_agreement_first,"without noise, control"
+C10a,"correlation of hemispheres, without noise, silenced",second,0.83,0.51 to 1.17,hemisphere_agreement_second,"without noise, silenced"
+C10b,"correlation of hemispheres, without noise, silenced",first,1.23,0.95 to 1.72,hemisphere_agreement_first,"without noise, silenced"
+D02a,"log likelihood against the graded model, full or absent",second,-72,-140 to -24,graded_or_full_second,full or absent
+D02b,"log likelihood against the graded model, full or absent",first,-115,-197 to -51,graded_or_full_first,full or absent
+D03a,"log likelihood against the graded model, full or absent, simulated from this model",second,115,81 to 151,graded_or_full_second,"full or absent, simulated from this model"
+D03b,"log likelihood against the graded model, full or absent, simulated from this model",first,167,129 to 206,graded_or_full_first,"full or absent, simulated from this model"
+D04a,"log likelihood against the graded model, full or absent, simulated from the graded model",second,-62,-87 to -38,graded_or_full_second,"full or absent, simulated from the graded model"
+D04b,"log likelihood against the graded model, full or absent, simulated from the graded model",first,-81,-108 to -54,graded_or_full_first,"full or absent, simulated from the graded model"
+D05a,"log likelihood against the graded model, full, wrong or absent",second,-136,-223 to -65,graded_or_full_second,"full, wrong or absent"
+D05b,"log likelihood against the graded model, full, wrong or absent",first,-193,-298 to -104,graded_or_full_first,"full, wrong or absent"
+D06a,"log likelihood against the graded model, full, wrong or absent, simulated from this model",second,126,89 to 164,graded_or_full_second,"full, wrong or absent, simulated from this model"
+D06b,"log likelihood against the graded model, full, wrong or absent, simulated from this model",first,175,132 to 217,graded_or_full_first,"full, wrong or absent, simulated from this model"
+D07a,"log likelihood against the graded model, full, wrong or absent, simulated from the graded model",second,-121,-153 to -89,graded_or_full_second,"full, wrong or absent, simulated from the graded model"
+D07b,"log likelihood against the graded model, full, wrong or absent, simulated from the graded model",first,-164,-201 to -127,graded_or_full_first,"full, wrong or absent, simulated from the graded model"
+D08a,"log likelihood against the graded model, full or absent, control trials",second,369,161 to 630,graded_or_full_second,"full or absent, control trials"
+D08b,"log likelihood against the graded model, full or absent, control trials",first,391,212 to 621,graded_or_full_first,"full or absent, control trials"
+D09a,"log likelihood against the graded model, full or absent, mice favoring the graded model",second,18 of 19,,graded_or_full_second,"full or absent, mice favoring the graded model"
+D09b,"log likelihood against the graded model, full or absent, mice favoring the graded model",first,16 of 17,,graded_or_full_first,"full or absent, mice favoring the graded model"
+D10a,"log likelihood against the graded model, full, wrong or absent, mice favoring the graded model",second,17 of 19,,graded_or_full_second,"full, wrong or absent, mice favoring the graded model"
+D10b,"log likelihood against the graded model, full, wrong or absent, mice favoring the graded model",first,16 of 17,,graded_or_full_first,"full, wrong or absent, mice favoring the graded model"
+D11,"log likelihood against the graded model, full or absent, p and simulated datasets",second,p = 0.001,1000 draws,graded_or_full_second,"full or absent, p and simulated datasets"
+D12,"log likelihood against the graded model, full, wrong or absent, p and simulated datasets",second,p = 0.001,1000 draws,graded_or_full_second,"full, wrong or absent, p and simulated datasets"
+D13a,rise in strength before the Go cue,second,0.14,0.06 to 0.21,strength_over_time_second,rise
+D13b,rise in strength before the Go cue,first,0.13,0.06 to 0.20,strength_over_time_first,rise
+D17a,"log likelihood against the graded model, some trials at 0.7 and the rest scattered",second,3,,mixtures_second,0.5-0.9/scattered rest/by strength/0.7
+D17b,"log likelihood against the graded model, some trials at 0.7 and the rest scattered",first,7,,mixtures_first,0.5-0.9/scattered rest/by strength/0.7
+D18a,"log likelihood against the graded model, best strength and the rest scattered",second,-17 to 19,,mixtures_second,0.5-0.9/scattered rest/interval
+D18b,"log likelihood against the graded model, best strength and the rest scattered",first,-11 to 42,,mixtures_first,0.5-0.9/scattered rest/interval
+D19a,"log likelihood against the graded model, 0.3 to 0.6 s after the Go cue, best strength",second,49 to 294,,mixtures_second,1.2-1.5/scattered rest/interval
+D19b,"log likelihood against the graded model, 0.3 to 0.6 s after the Go cue, best strength",first,65 to 311,,mixtures_first,1.2-1.5/scattered rest/interval
+D21a,"log likelihood against the graded model, 0 to 0.3 s after the Go cue, best strength",second,-28 to 83,,mixtures_second,0.9-1.2/scattered rest/interval
+D21b,"log likelihood against the graded model, 0 to 0.3 s after the Go cue, best strength",first,19 to 217,,mixtures_first,0.9-1.2/scattered rest/interval
+D22a,"log likelihood against the graded model, 0.3 to 0.6 s after the Go cue, best strength",second,162,,mixtures_second,1.2-1.5/scattered rest/at best strength
+D22b,"log likelihood against the graded model, 0.3 to 0.6 s after the Go cue, best strength",first,159,,mixtures_first,1.2-1.5/scattered rest/at best strength
+D24a,"log likelihood against the graded model, full or absent, joint axis",second,-19,-50 to 4,graded_or_full_second,"full or absent, joint axis"
+D24b,"log likelihood against the graded model, full or absent, joint axis",first,-48,-100 to -6,graded_or_full_first,"full or absent, joint axis"
+D25a,"log likelihood against the graded model, full, wrong or absent, joint axis",second,-58,-110 to -15,graded_or_full_second,"full, wrong or absent, joint axis"
+D25b,"log likelihood against the graded model, full, wrong or absent, joint axis",first,-83,-159 to -16,graded_or_full_first,"full, wrong or absent, joint axis"
+D26a,"log likelihood against the graded model, some trials at 0.7 and the rest empty",second,-50,,mixtures_second,0.5-0.9/empty rest/by strength/0.7
+D26b,"log likelihood against the graded model, some trials at 0.7 and the rest empty",first,-38,,mixtures_first,0.5-0.9/empty rest/by strength/0.7
+D27a,"log likelihood against the graded model, best strength and the rest empty",second,-104 to -8,,mixtures_second,0.5-0.9/empty rest/interval
+D27b,"log likelihood against the graded model, best strength and the rest empty",first,-110 to 6,,mixtures_first,0.5-0.9/empty rest/interval
+E05a,"ROC area of right and left licks within one instructed side, silenced",second,0.70,0.64 to 0.75,signal_and_lick_second,"area, silenced"
+E05b,"ROC area of right and left licks within one instructed side, silenced",first,0.74,0.68 to 0.79,signal_and_lick_first,"area, silenced"
+E06a,"ROC area of right and left licks within one instructed side, control",second,0.80,0.76 to 0.85,signal_and_lick_second,"area, control"
+E06b,"ROC area of right and left licks within one instructed side, control",first,0.84,0.79 to 0.88,signal_and_lick_first,"area, control"
+E13a,predicted and actual performance without firing left,second,0.80,0.24 to 0.89,firing_during_light_second,predicted and actual performance without firing left
+E13b,predicted and actual performance without firing left,first,0.67,0.36 to 0.91,firing_during_light_first,predicted and actual performance without firing left
+E14a,firing left and performance,second,0.08,-0.41 to 0.56,firing_during_light_second,firing left and performance
+E14b,firing left and performance,first,0.16,-0.35 to 0.59,firing_during_light_first,firing left and performance
+E15a,firing left and returned signal,second,-0.09,-0.51 to 0.30,firing_during_light_second,firing left and returned signal
+E15b,firing left and returned signal,first,0.09,-0.31 to 0.47,firing_during_light_first,firing left and returned signal
+M04b,"strength with all, 62% and 38% of control trials",first,"0.53, 0.54, 0.54",,fewer_control_trials_first,strength
+N03a,"recordings and mice, graded and full states",second,"60, 19",,graded_or_full_second,recordings and mice
+N03b,"recordings and mice, graded and full states",first,"53, 17",,graded_or_full_first,recordings and mice
+N04a,"silenced trials, graded and full states",second,2992,,graded_or_full_second,silenced trials
+N04b,"silenced trials, graded and full states",first,2809,,graded_or_full_first,silenced trials
+N08a,"recordings and mice, separation of single trials",second,"72, 20",,separation_over_time_second,recordings and mice
+N08b,"recordings and mice, separation of single trials",first,"59, 19",,separation_over_time_first,recordings and mice
+Y22,"recordings, mice, control and silenced trials over time",first,"57, 19, 14508, 3029",,trials_over_time_first,"recordings, mice, control and silenced trials"
+Y24,"median silenced trial, end of the delay and after the Go cue",first,"0.26, 0.63",,trials_over_time_first,"median silenced trial, end of the delay and after the Go cue"
