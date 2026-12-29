@@ -160,13 +160,14 @@ def colored_density(density, share_right):
 def panel_e(figure, x, y, signal):
     """Distribution of the signal over all single trials."""
     limit = 2.4
+    half_bin = (signal["time"][1] - signal["time"][0]) / 2
     for i, (condition, label) in enumerate(CONDITIONS):
         axes = style.add_axes(figure, x, y + 20.5 * i, 35, 17.5)
         times = signal[f"times_shown_{condition}"]
         axes.imshow(
             colored_density(signal[f"density_{condition}"], signal[f"share_right_{condition}"]),
             origin="lower",
-            extent=(times[0], times[-1], -limit, limit),
+            extent=(times[0] - half_bin, times[-1] + half_bin, -limit, limit),
             aspect="auto",
             interpolation="bilinear",
             rasterized=True,
@@ -177,7 +178,7 @@ def panel_e(figure, x, y, signal):
                 signal["time"], average, color=np.array(to_rgb(color)) * 0.62, lw=0.9, zorder=4
             )
         image_trial_axis(axes, labels=i == 1)
-        axes.set_xlim(-1.55, 1.67)
+        axes.set_xlim(-1.55, config.DELAY)
         axes.set_ylim(-limit, limit)
         axes.set_yticks([-2, -1, 0, 1, 2], ["-2", "", "0", "", "2"])
         axes.set_ylabel("Signal")
